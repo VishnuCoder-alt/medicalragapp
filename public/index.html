@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oncology Expert Chat</title>
+    <!-- Tailwind CSS CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to the external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex items-center justify-center">
+    <div id="app-container" class="bg-white rounded-lg shadow-xl m-4 w-full md:w-2/3 lg:w-1/2 flex flex-col overflow-hidden">
+        <header class="p-4 bg-gray-800 text-white text-xl font-bold text-center rounded-t-lg">
+            Oncology Expert Chat
+        </header>
+
+        <!-- Chat messages display area -->
+        <div id="chat-messages" class="flex-1 overflow-y-auto p-4 bg-gray-100">
+            <div class="model-message">
+                Hello! I am your personal Oncology Expert. How can I assist you today?
+            </div>
+        </div>
+
+        <!-- User input form -->
+        <form id="chat-form" class="p-4 bg-white border-t border-gray-200 flex items-center gap-2">
+            <input 
+                id="user-input" 
+                type="text" 
+                placeholder="Ask me anything..." 
+                class="flex-1 p-3 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+                autocomplete="off"
+            />
+            <button 
+                type="submit" 
+                class="bg-blue-600 text-white rounded-full p-3 h-12 w-12 flex items-center justify-center hover:bg-blue-700 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-send">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </form>
+    </div>
+    <!-- Link to the external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
